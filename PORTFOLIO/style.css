@@ -1,0 +1,144 @@
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080b16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 4%;
+    background-color: #101426;
+    border-bottom: 1px solid #292d46;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+/* LINKS AND ICONS */
+
+.nav-links a,
+.nav-icons a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* HOVER EFFECT */
+
+.nav-links a:hover,
+.nav-icons a:hover {
+    color: #a17aff;
+}
+
+/* NAVIGATION ICONS */
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 8, 22, 0.95),
+            rgba(5, 8, 22, 0.35)
+        ),
+        url("image.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    max-width: 550px;
+}
+
+/* TAGLINE */
+
+.tagline {
+    color: #ad87ff;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* MAIN HEADING */
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #a17aff;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #d0d0df;
+    margin-bottom: 25px;
+}
+
+/* SHOP BUTTON */
+
+.shop-btn {
+    display: inline-block;
+    background-color: #805bff;
+    color: white;
+    text-decoration: none;
+    padding: 13px 27px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* BUTTON HOVER EFFECT */
+
+.shop-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #805bff;
+}
