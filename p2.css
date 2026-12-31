@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.name{
+    border-color: green;
+}
+
+h1{
+    text-align: center;
+}
+
+.box{
+    justify-content: center;
+    text-align: center;
+}
+
+.email{
+    border-color: red;
+}
+
+.no{
+    border-color: blue;
+}
+
+.pin{
+    border-color: chocolate;
+}
+
+.guest{
+    border-color: gold;
+}
+
+.checkbox{
+    color: darkgrey;
+}
+
+.submit{
+    color: white;
+    background-color: navy;
+    width: 200px;
+    height: 30px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
