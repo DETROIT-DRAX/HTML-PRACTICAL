@@ -82,7 +82,7 @@ body {
             rgba(5, 8, 22, 0.95),
             rgba(5, 8, 22, 0.35)
         ),
-        url("image.jpg");
+        url("images/image.jpg");
 
     background-size: cover;
     background-position: center;
@@ -169,4 +169,120 @@ body {
 .service-box p {
     color: #a9a9bb;
     font-size: 12px;
+}
+
+/* FEATURED PRODUCTS */
+
+main {
+    padding: 25px 4%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    border-bottom: 3px solid #9165ff;
+    padding-bottom: 8px;
+}
+
+.view-all {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #a17aff;
+    border-radius: 20px;
+    padding: 9px 18px;
+}
+
+
+/* PRODUCT GRID */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.product-card {
+    background-color: #171a2b;
+    border: 1px solid #30334c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    border-color: #9670ff;
+    box-shadow: 0 5px 20px rgba(126, 87, 255, 0.2);
+}
+
+.product-image {
+    height: 175px;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #965aff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.sale {
+    background-color: #ef438d;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.product-info {
+    padding: 13px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.price del {
+    color: #858599;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.cart-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(90deg, #6848df, #8057ed);
+    color: white;
+    text-decoration: none;
+    padding: 11px 5px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cart-btn:hover {
+    background: #a17aff;
 }
