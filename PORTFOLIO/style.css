@@ -319,3 +319,23 @@ main {
     line-height: 1.6;
 }
 
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background-color: #101426;
+    padding: 30px 15px;
+    border-top: 1px solid #30334c;
+}
+
+footer h2 {
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #a9a9bb;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
