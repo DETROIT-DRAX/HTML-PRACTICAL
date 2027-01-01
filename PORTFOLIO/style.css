@@ -142,3 +142,31 @@ body {
     transform: translateY(-3px);
     box-shadow: 0 0 20px #805bff;
 }
+
+/* SERVICES SECTION */
+
+.services {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 15px 4%;
+    padding: 22px 10px;
+    background-color: #14182a;
+    border: 1px solid #30334e;
+    border-radius: 15px;
+}
+
+.service-box {
+    text-align: center;
+    padding: 5px 15px;
+}
+
+.service-box h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.service-box p {
+    color: #a9a9bb;
+    font-size: 12px;
+}
