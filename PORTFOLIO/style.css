@@ -339,3 +339,81 @@ footer p {
     font-size: 13px;
 }
 
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1000px) {
+
+    .product-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+
+@media screen and (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-icons {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 35px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .services {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 145px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .about h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+@media screen and (max-width: 380px) {
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
