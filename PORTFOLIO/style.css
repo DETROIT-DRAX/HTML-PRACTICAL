@@ -286,3 +286,36 @@ main {
 .cart-btn:hover {
     background: #a17aff;
 }
+
+/* ABOUT SECTION */
+
+.about {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    padding: 35px 5%;
+    background:
+        linear-gradient(
+            90deg,
+            #080b16,
+            rgba(8, 11, 22, 0.5)
+        ),
+        url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.about h2 span {
+    color: #a17aff;
+}
+
+.about p {
+    color: #d0d0df;
+    line-height: 1.6;
+}
+
